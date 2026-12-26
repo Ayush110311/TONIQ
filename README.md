@@ -1,8 +1,17 @@
+> **Note:** **TONIQ** is an unofficial, renamed fork of [LastWave-Native](https://github.com/Clash-Projects/LastWave-Native) by **Clash-Projects**.
+>
+> **Changes made:** Changed the app display name to `TONIQ` and updated the Android application ID to `com.toniq.music`. All original features, code, and credit belong to the LastWave authors.
+>
+> This project remains licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See the `LICENSE` file for details.
+
+---
+
+
 <div align="center">
 
 <img src="assets/LastWave_banner_v2_1440p.png" alt="LastWave Banner" width="100%" style="border-radius: 16px;" />
 
-<h1>LastWave</h1>
+<h1>TONIQ</h1>
 
 **Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.**
 
